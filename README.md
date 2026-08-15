@@ -81,9 +81,5 @@ The dataset includes:
 
 ---
 
-## 📫 Let's Connect
 
-Feel free to connect on [LinkedIn](https://www.linkedin.com/in/modupeeyinla) or explore more projects on [Notion](https://www.notion.so/Customer-Churn-Analysis-Power-BI-Dashboard-209c4022a4558053b515de25feb4189d).
-
----
 
