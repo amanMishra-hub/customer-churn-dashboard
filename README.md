@@ -61,7 +61,7 @@ This section analyses churn patterns by customer support activity, device protec
 
 ## 📎 Screenshots
 
-Below are sample screenshots from the dashboard. Visit the 🔗 [Full Dashboard on Notion](https://www.notion.so/Customer-Churn-Analysis-Power-BI-Dashboard-209c4022a4558053b515de25feb4189d)
+Below are sample screenshots from the dashboard.
  for full visual walkthrough.
 
 ![Dashboard Overview](https://github.com/Mo-Dupe/powerbi-customer-churn-dashboard/blob/ff6cec549bf6c3f1da41659b07900f4cb52eb54f/customer%20churn-%20data%20overview%20shot.png)
